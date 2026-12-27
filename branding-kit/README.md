@@ -47,7 +47,9 @@ branding-kit/
 │       ├── conf-branding-snippet.py             # Sphinx conf.py settings for ansible.lemche.net
 │       └── lemchenet-ansible.css                # Stylesheet of ansible.lemche.net
 └── tools/
-    └── build.py                                 # Draws the logos and renders the PNG and JPEG files
+    ├── build.py                                 # Draws the logos and renders the PNG and JPEG files
+    ├── build-guidelines                         # Renders BRAND-GUIDELINES.pdf
+    └── guidelines.html                          # Source of BRAND-GUIDELINES.pdf
 ```
 
 ---
@@ -84,8 +86,10 @@ branding-kit/
 
 ---
 
-## 5. Changing a logo
+## 5. Changing the kit
 
-The badge is drawn in `logos/svg/icon-terminal-chevron.svg`. `tools/build.py` draws the four logos with text from it, and renders the PNG and JPEG files. The smaller favicons, `favicon.ico` and the PDF are not generated.
+The badge is drawn in `logos/svg/icon-terminal-chevron.svg`. `tools/build.py` draws the four logos with text from it, and renders the PNG and JPEG files. The smaller favicons and `favicon.ico` are not generated.
 
 The letters are outlines, so the logos need no font. `ANSIBLE` is drawn in Noto Sans Mono, the fallback for Roboto Mono; give the script Roboto Mono to use that instead.
+
+`BRAND-GUIDELINES.pdf` is rendered from `tools/guidelines.html` by `tools/build-guidelines`, which says what it needs. When you change a logo, a colour or a rule here, change it there and render it again.
