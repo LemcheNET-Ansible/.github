@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LemcheNET-Ansible/.github/main/profile/lemchenet-lockup-dark.svg">
-    <img src="https://raw.githubusercontent.com/LemcheNET-Ansible/.github/main/profile/lemchenet-lockup.svg" alt="Lemche.NET" height="56">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LemcheNET-Ansible/.github/main/brand/lockup-dark.svg">
+    <img src="https://raw.githubusercontent.com/LemcheNET-Ansible/.github/main/brand/lockup.svg" alt="Lemche.NET Ansible" height="180">
   </picture>
 </p>
 
