@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Render BRAND-GUIDELINES.pdf from guidelines.html.
+# Usage: build-guidelines <folder with Roboto-Slab-Bold.woff2, lato-normal.woff2 and lato-bold.woff2>
+# The Python package sphinx_rtd_theme has them in static/css/fonts/. Needs google-chrome and Noto Sans Mono.
+set -euo pipefail
+kit=$(cd "$(dirname "$0")/.." && pwd)
+fonts=$(cd "${1:?Give the folder with the fonts}" && pwd)
+for f in Roboto-Slab-Bold lato-normal lato-bold; do [ -f "$fonts/$f.woff2" ] || { echo "No $f.woff2 in $fonts" >&2; exit 1; }; done
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+mkdir "$tmp/tools"
+cp -r "$kit/logos" "$tmp/"
+cp "$kit/tools/guidelines.html" "$tmp/tools/"
+cat >"$tmp/tools/fonts.css" <<CSS
+@font-face { font-family: 'Roboto Slab'; font-weight: 700; src: url('file://$fonts/Roboto-Slab-Bold.woff2'); }
+@font-face { font-family: Lato; font-weight: 400; src: url('file://$fonts/lato-normal.woff2'); }
+@font-face { font-family: Lato; font-weight: 700; src: url('file://$fonts/lato-bold.woff2'); }
+CSS
+google-chrome --headless=new --user-data-dir="$tmp/chrome" --allow-file-access-from-files --no-pdf-header-footer \
+  --print-to-pdf="$kit/BRAND-GUIDELINES.pdf" "file://$tmp/tools/guidelines.html" 2>/dev/null
