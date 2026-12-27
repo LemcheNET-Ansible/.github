@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a vulnerability privately
+    url: https://github.com/LemcheNET-Ansible/.github/blob/main/SECURITY.md
+    about: Never in a public issue.

@@ -1,0 +1,33 @@
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LemcheNET-Ansible/.github/main/profile/lemchenet-lockup-dark.svg">
+    <img src="https://raw.githubusercontent.com/LemcheNET-Ansible/.github/main/profile/lemchenet-lockup.svg" alt="Lemche.NET" height="56">
+  </picture>
+</p>
+
+# Ansible content from Lemche.NET
+
+Ansible collections by [Valdemar Lemche](https://lemche.net): roles, modules and filters for Linux servers and the services on them. They come from running a real network at home, and are rewritten so that others can use them.
+
+**Status: early.** No collection is published yet. They become public one at a time, when each role has a test that checks its result.
+
+## What you can use now
+
+| Project | What it does |
+| :-- | :-- |
+| [ansible-filters-ldif](https://github.com/LemcheNET-Ansible/ansible-filters-ldif) | Filters to read and write LDIF. Older than the collections, and not part of one yet |
+
+## What to expect from a collection
+
+- **It asks, it does not fetch.** Secrets are variables that you set. No role reads them from a server of ours.
+- **It is documented.** Every variable is described, in the same format as the collections on docs.ansible.com.
+- **It says what was tested.** Every README has a Status section that also names what was not tested.
+- **It is versioned.** [Semantic versioning](https://semver.org/) and a changelog. A renamed role or variable is never a surprise in a minor version after 1.0.0.
+
+## More
+
+- Contributing: [CONTRIBUTING.md](https://github.com/LemcheNET-Ansible/.github/blob/main/CONTRIBUTING.md)
+- Security: report privately, as described in [SECURITY.md](https://github.com/LemcheNET-Ansible/.github/blob/main/SECURITY.md)
+- Other projects: [LemcheNET](https://github.com/LemcheNET)
+
+Collections are licensed under GPL-3.0-or-later. Not affiliated with Red Hat or the Ansible project.
