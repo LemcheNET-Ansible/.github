@@ -1,0 +1,33 @@
+/* Lemche.NET Ansible — Brand Design Tokens (CSS Custom Properties) */
+/* Loads no fonts. Host them yourself: a request to Google sends it the visitor's address. */
+
+:root {
+  /* Core Brand Palette */
+  --lna-color-primary: #2546C7;      /* Lemche Royal Blue */
+  --lna-color-secondary: #5BBDBF;    /* Docs Teal */
+  --lna-color-accent: #FFC13B;       /* Circuit Amber Gold */
+  --lna-color-neutral: #343131;      /* Dark Charcoal */
+  --lna-color-background: #FCFCFC;   /* Off-White Canvas */
+
+  /* Semantic Surface & Text Tokens (Light Mode Default) */
+  --lna-surface-canvas: var(--lna-color-background);
+  --lna-surface-sidebar: var(--lna-color-neutral);
+  --lna-text-primary: var(--lna-color-neutral);
+  --lna-text-inverse: var(--lna-color-background);
+  --lna-link-color: var(--lna-color-primary);
+  --lna-border-accent: var(--lna-color-secondary);
+
+  /* Typography */
+  --lna-font-heading: 'Roboto Slab', Georgia, serif;
+  --lna-font-body: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --lna-font-mono: 'Roboto Mono', 'Mona Sans Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="auto"],
+  :root[data-theme="dark"] {
+    --lna-surface-canvas: #0D1117;
+    --lna-text-primary: #FCFCFC;
+    --lna-link-color: #5BBDBF;
+  }
+}
