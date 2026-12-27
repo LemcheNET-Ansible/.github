@@ -1,0 +1,18 @@
+// Lemche.NET Ansible — Brand Design Tokens (SCSS)
+$lna-lemche-royal-blue: #2546C7 !default;
+$lna-docs-teal: #5BBDBF !default;
+$lna-circuit-amber-gold: #FFC13B !default;
+$lna-dark-charcoal: #343131 !default;
+$lna-off-white-canvas: #FCFCFC !default;
+
+$lna-colors: (
+  "primary": $lna-lemche-royal-blue,
+  "secondary": $lna-docs-teal,
+  "accent": $lna-circuit-amber-gold,
+  "neutral": $lna-dark-charcoal,
+  "background": $lna-off-white-canvas
+) !default;
+
+$lna-font-heading: 'Roboto Slab', Georgia, serif !default;
+$lna-font-body: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !default;
+$lna-font-mono: 'Roboto Mono', 'Mona Sans Mono', ui-monospace, SFMono-Regular, monospace !default;

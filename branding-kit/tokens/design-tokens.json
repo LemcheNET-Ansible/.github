@@ -1,0 +1,87 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "brand": {
+    "name": "Lemche.NET Ansible",
+    "docsUrl": "https://ansible.lemche.net",
+    "githubOrgUrl": "https://github.com/LemcheNET-Ansible",
+    "parentOrgUrl": "https://github.com/LemcheNET"
+  },
+  "color": {
+    "lemche-royal-blue": {
+      "$type": "color",
+      "$value": "#2546C7",
+      "rgb": "rgb(37, 70, 199)",
+      "hsl": "hsl(228, 69%, 46%)",
+      "role": "primary",
+      "usage": "Primary brand frame, icon outer border, primary interactive links, and left segment of signature split underline."
+    },
+    "docs-teal": {
+      "$type": "color",
+      "$value": "#5BBDBF",
+      "rgb": "rgb(91, 189, 191)",
+      "hsl": "hsl(181, 44%, 55%)",
+      "role": "secondary",
+      "usage": "Terminal prompt chevron, Sphinx sidebar search header, section accents, and right segment of signature split underline."
+    },
+    "circuit-amber-gold": {
+      "$type": "color",
+      "$value": "#FFC13B",
+      "rgb": "rgb(255, 193, 59)",
+      "hsl": "hsl(41, 100%, 62%)",
+      "role": "accent",
+      "usage": "Terminal cursor block linking to parent Lemche.NET circuit-node lineage and high-visibility status highlights."
+    },
+    "dark-charcoal": {
+      "$type": "color",
+      "$value": "#343131",
+      "rgb": "rgb(52, 49, 49)",
+      "hsl": "hsl(0, 3%, 20%)",
+      "role": "neutral",
+      "usage": "Terminal inner panel, Sphinx left navigation sidebar background, and primary typography on light surfaces."
+    },
+    "off-white-canvas": {
+      "$type": "color",
+      "$value": "#FCFCFC",
+      "rgb": "rgb(252, 252, 252)",
+      "hsl": "hsl(0, 0%, 99%)",
+      "role": "background",
+      "usage": "Main documentation reading canvas, terminal top-left status dot, and reversed wordmark typography on dark surfaces."
+    }
+  },
+  "typography": {
+    "heading": {
+      "$type": "fontFamily",
+      "$value": [
+        "Roboto Slab",
+        "Georgia",
+        "serif"
+      ],
+      "weight": 700,
+      "usage": "Brand wordmark (Lemche.NET), page titles, and documentation section headings."
+    },
+    "body": {
+      "$type": "fontFamily",
+      "$value": [
+        "Lato",
+        "-apple-system",
+        "BlinkMacSystemFont",
+        "Segoe UI",
+        "sans-serif"
+      ],
+      "weight": 400,
+      "usage": "Long-form technical documentation prose, UI navigation labels, and specification tables."
+    },
+    "accent": {
+      "$type": "fontFamily",
+      "$value": [
+        "Roboto Mono",
+        "Mona Sans Mono",
+        "ui-monospace",
+        "SFMono-Regular",
+        "monospace"
+      ],
+      "weight": 400,
+      "usage": "ANSIBLE sub-label, collection slugs (e.g., ansible-filters-ldif), version numbers, CLI commands, and YAML blocks."
+    }
+  }
+}
