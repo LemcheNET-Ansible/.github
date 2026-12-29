@@ -9,13 +9,14 @@
 
 Ansible collections by [Valdemar Lemche](https://lemche.net): roles, modules and filters for Linux servers and the services on them. They come from running a real network at home, and are rewritten so that others can use them.
 
-**Status: early.** `lemchenet.edgeos` is the first published collection. It is installed from GitHub, because it is not on Ansible Galaxy yet. The others become public one at a time, when each role has a test that checks its result.
+**Status: early.** `lemchenet.edgeos` and `lemchenet.system` are published. They are installed from GitHub, because they are not on Ansible Galaxy yet. The others become public one at a time, when each role has a test that checks its result.
 
 ## What you can use now
 
 | Project | What it does |
 | :-- | :-- |
 | [lemchenet.edgeos](https://github.com/LemcheNET-Ansible/lemchenet.edgeos) | Modules and plugins to manage Ubiquiti EdgeOS routers. [Documentation](https://ansible.lemche.net/collections/lemchenet/edgeos/) |
+| [lemchenet.system](https://github.com/LemcheNET-Ansible/lemchenet.system) | Roles for basic Linux configuration: packages, users, time, logs, mail and firewall. [Documentation](https://ansible.lemche.net/collections/lemchenet/system/) |
 | [ansible-filters-ldif](https://github.com/LemcheNET-Ansible/ansible-filters-ldif) | Filters to read and write LDIF. Older than the collections, and not part of one yet |
 
 ## What to expect from a collection
